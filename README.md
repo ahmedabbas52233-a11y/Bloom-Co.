@@ -1,6 +1,6 @@
 # 🌸 Bloom & Co. — Flower Shop
 
-![Build](https://github.com/YOUR-USERNAME/flower-shop-java/actions/workflows/build.yml/badge.svg)
+![Build](https://github.com/ahmedabbas52233-a11y/flower-shop-java/actions/workflows/build.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-blue?logo=openjdk)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -31,7 +31,7 @@ java -jar BloomShop.jar
 
 - 12 flower types · 7 colors · 3 sizes
 - Live price preview before confirming each order
-- Order confirmation step (accept / cancel)
+- Order confirmation step (accept/cancel)
 - Up to 100 orders per session with a hard capacity guard
 - Statistics: total revenue, min/max, average, price range, most popular flower & color
 - Full order history with receipt-style formatting
