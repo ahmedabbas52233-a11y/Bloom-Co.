@@ -2,8 +2,10 @@
 out/
 *.class
 
-# Packaged jar (keep BloomShop.jar in repo as a release artifact)
-# *.jar
+# Packaged artifacts
+*.jar
+*.war
+*.ear
 
 # IDE files
 .idea/
@@ -16,11 +18,14 @@ nbproject/
 .DS_Store
 Thumbs.db
 
-# Maven / Gradle (for when you add a build tool in Phase 3)
+# Build tools (Phase 3 ready)
 target/
 build/
 .gradle/
 *.gradle.kts.bak
+
+# Logs
+*.log
 
 # Test output
 test-output/
