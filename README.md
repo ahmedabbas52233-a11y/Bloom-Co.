@@ -1,6 +1,6 @@
 # 🌸 Bloom & Co. — Flower Shop
 
-![Build](https://github.com/ahmedabbas52233-a11y/flower-shop-java/actions/workflows/build.yml/badge.svg)
+![Build](https://github.com/ahmedabbas52233-a11y/Bloom-Co./actions/workflows/build.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-blue?logo=openjdk)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
