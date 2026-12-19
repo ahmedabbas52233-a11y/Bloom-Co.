@@ -1,10 +1,10 @@
-# 🌸 Bloom & Co. — Flower Shop
+# 🌸 Bloom & Co.: Flower Shop
 
 ![Build](https://github.com/ahmedabbas52233-a11y/Bloom-Co./actions/workflows/build.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-blue?logo=openjdk)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-A refactored Java console application demonstrating OOP design principles, clean package architecture, and idiomatic Java 17+ patterns — built as a portfolio piece and structured for Spring Boot extension.
+A refactored Java console application demonstrating OOP design principles, clean package architecture, and idiomatic Java 17+ patterns: built as a portfolio piece and structured for Spring Boot extension.
 
 ---
 
@@ -12,8 +12,8 @@ A refactored Java console application demonstrating OOP design principles, clean
 
 ```bash
 # Clone
-git clone https://github.com/YOUR-USERNAME/flower-shop-java.git
-cd flower-shop-java
+git clone https://github.com/ahmedabbas52233-a11y/Bloom-Co..git
+cd Bloom-Co.
 
 # Compile (JDK 17+)
 javac -d out -sourcepath src src/com/bloomshop/Main.java
@@ -35,7 +35,7 @@ java -jar BloomShop.jar
 - Up to 100 orders per session with a hard capacity guard
 - Statistics: total revenue, min/max, average, price range, most popular flower & color
 - Full order history with receipt-style formatting
-- All input validated — no crashes on bad input or extra orders
+- All input validated: no crashes on bad input or extra orders
 
 ---
 
@@ -82,7 +82,7 @@ com.bloomshop/
 | Structure | 3 duplicate files | Single entry point, clear package layout |
 | Domain model | Parallel `String[]` arrays | Typed enums with fields |
 | Pricing logic | Hardcoded `1.2 / 1.3` for every order | Encapsulated in enum constructors |
-| Order storage | `String[10][4]` — crashes at order #11 | `ArrayList<Bouquet>` with capacity guard |
+| Order storage | `String[10][4]`: crashes at order #11 | `ArrayList<Bouquet>` with capacity guard |
 | Statistics | Printed `"Summary statistics provided."` (stub) | Full `OrderStatistics` via Streams |
 | Input validation | Scattered across files | Centralised in `ConsoleHelper` |
 | OOP | All `static` methods, zero classes | Enum · Value object · Service · UI |
@@ -92,14 +92,14 @@ com.bloomshop/
 
 ## Roadmap
 
-**Phase 3 — Spring Boot REST API**
+**Phase 3: Spring Boot REST API**
 ```
 POST /orders          → place an order, receive JSON receipt
 GET  /orders          → paginated order history
 GET  /statistics      → OrderStatistics as JSON
 ```
 
-**Phase 4 — React frontend**
+**Phase 4: React frontend**
 - Live bouquet builder with real-time price preview
 - Revenue chart and order history dashboard
 - Deployed on Vercel, API on Railway
